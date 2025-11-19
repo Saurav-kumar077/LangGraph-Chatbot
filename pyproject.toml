@@ -1,0 +1,25 @@
+[project]
+name = "langgraph-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.12.0",
+    "fastapi[all]>=0.117.1",
+    "fastembed>=0.7.3",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.29",
+    "langchain-groq>=0.3.8",
+    "langchain-huggingface>=0.3.1",
+    "langchain-openai>=0.3.33",
+    "langchain-pinecone>=0.2.12",
+    "langchain-tavily>=0.2.11",
+    "langchain-text-splitters>=0.3.11",
+    "langgraph>=0.6.7",
+    "pinecone-client>=6.0.0",
+    "pypdf>=6.1.0",
+    "python-dotenv>=1.1.1",
+    "sentence-transformers>=5.1.0",
+    "uvicorn[standard]>=0.36.0",
+]

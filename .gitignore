@@ -1,0 +1,56 @@
+# -------------------------
+# Python Generated Files
+# -------------------------
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / Packaging
+build/
+dist/
+wheels/
+*.egg-info/
+.eggs/
+
+# -------------------------
+# Environments
+# -------------------------
+.venv/
+env/
+ENV/
+venv/
+
+# -------------------------
+# Environment Variables
+# -------------------------
+.env
+*.env
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# IDE / Editor Settings
+# -------------------------
+.vscode/
+.idea/
+
+# -------------------------
+# PDF Files (Optional - remove if you WANT to push PDFs)
+# -------------------------
+*.pdf
+
+# -------------------------
+# OS Generated Files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Others
+# -------------------------
+.ipynb_checkpoints/
